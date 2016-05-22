@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0Bx3VVbqstitiVHhGN0x2WGVrakk/view?usp=sharing)
+![](<img width="281" alt="main controls 1" src="https://cloud.githubusercontent.com/assets/19515882/15454297/a170d818-202c-11e6-8494-ecb6ebf39737.png">)
