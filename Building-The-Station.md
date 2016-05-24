@@ -79,10 +79,33 @@ _0. Photocell (rainfall)
 6. Photocell (overall light input)
 7. Temperature_
 
-There is a total of 6 light sensors in place. For the first five I simply attached two Jumpercables in place of the PhotoCell sensors; as these would act as the rainfall sensors which were to be added later. 
+There is a total of 6 light sensors in place. For the first five I simply attached two Jumper-cables in place of the PhotoCell sensors; as these would act as the rainfall sensors which were to be added later. 
 
 The sixth and final PhotoCell was simply placed directly to the Breadboard. This would act as the main light sensor for the overall light of the local weather conditions. 
 
 
-Next I placed the tempurate sensor
+Next I placed the temperature sensor using the following method: <a href="http://imgur.com/6RNn3wb"><img src="http://i.imgur.com/6RNn3wb.png" title="source: imgur.com" /></a>
+
+_Please note: Be sure not to mismatch the GND and 5v/3v3 connections as this could result in burning out the sensor._
+
+Once all the cables are in place I began creating a transparent surround that could be place over the sensors. This would ensure that no water or other corrosive elements could access the electronic components. 
+
+To create the surround I acquired five pieces of transparent plexiglass. However, I quickly discovered an original box for a GoPro camera that contained a plastic transparent surround. 
+
+With the transparent surround I could then attach the five PhotoCell sensors to the inside of the box. 
+
+To do this I first acquired a scientifically accurate funnel that could be used to measure the sensors at 10ml intervals apart. 
+
+With these measurements I could then space the sensors at equal distances. The sensors were placed onto a strip of electrical tape and glued down to ensure they could not move around in transit. Two Jumper-cables were then soldered onto each sensor that could then be attached to the Breadboard.
+
+<a href="http://imgur.com/ihUQZgw"><img src="http://i.imgur.com/ihUQZgw.jpg" title="source: imgur.com" /></a>
+
+I then used double sided sticky tape placed on the inside of the transparent cover where the sensors could then be attached to. 
+
+<a href="http://imgur.com/XKN5084"><img src="http://i.imgur.com/XKN5084.jpg" title="source: imgur.com" /></a>
+
+Once the sensors were in place the transparent cover could then be placed over the upper compartment and aligned using the oriongal 10.2cm x 10.2 cm measurements made at the beginning of the project. 
+
+
+
 
