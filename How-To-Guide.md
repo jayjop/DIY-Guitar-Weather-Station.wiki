@@ -22,10 +22,28 @@ To the right of this section you have a variety of options to alter the the way 
 
 You have four different options. You must select one option per selection box in order for the patch to operate. 
 
-SCALE TYPE: Changes between using a Major and Minor scales or Pentatonic and Lydian scales.
+**SCALE TYPE**: Changes between using a Major and Minor scales or Pentatonic and Lydian scales.
 
-SCALE CONTROL: The scales will run in either SEQUENCE or RANDOM
+**SCALE CONTROL**: The scales will run in either SEQUENCE or RANDOM
  
-VELOCITY CONTROL: The velocity of the instruments can be set to STATIC, LIGHT INPUT or RANDOM.   
+**VELOCITY CONTROL**: The velocity of the instruments can be set to STATIC, LIGHT INPUT or RANDOM.   
 
-GUITAR CONTROL: This sets how the rain measurement will affect the guitar. You can choose between DELAY or REVERB.
+**GUITAR CONTROL**: This sets how the rain measurement will affect the guitar. You can choose between DELAY or REVERB.
+
+_Don't forget to set your 'audio settings' to their relevant inputs and outputs._
+
+_Don't forget to turn the DSP on!_
+
+
+Once you have set the above settings simply press START SEQUENCER:
+
+<a href="http://imgur.com/Jv946wK"><img src="http://i.imgur.com/Jv946wK.png" title="source: imgur.com" /></a>
+
+To stop the sequencer simply click STOP SEQUENCER:
+
+<a href="http://imgur.com/PUd8IBb"><img src="http://i.imgur.com/PUd8IBb.png" title="source: imgur.com" /></a>
+
+
+And that's it! Play around with different settings and you can even change the state of the Weather Station by artificially changing the local temperature. 
+
+A few examples include: Using a hairdryer to change the temperature. Use a blanket over the Weather Station to change the light. Pour a cub of water (or use a watering can) over the rain catchment area to simulate rainfall.   
