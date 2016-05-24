@@ -1,1 +1,1 @@
-![](https://photos.google.com/album/AF1QipPITewtkTJijsGedhvrz_PSVYS1X_P5YwFldiEH/photo/AF1QipM-iAtZCmn76CgAgh_US8aZrcEfEX8BACN-rOD9)![](https://goo.gl/photos/zWC194oLdXyTYfmw7)
+![Main Controls for Weather Station](https://goo.gl/photos/5egPa3FMrBAJmkaaA)
