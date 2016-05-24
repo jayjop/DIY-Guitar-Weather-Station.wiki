@@ -1,5 +1,7 @@
 
-The first thing you need to do before opening the 'DIY Guitar Weather Station_James Prosser.pd' patch you must first open the connection between the Arduino and PD-extended. To do this simply open the patch 'DIY GWS Arduino Patch.pd' and navigate to the serial port switch and select the serial port of the Arduino (by default this should be '01'). 
+The first thing you need to do before opening the _'DIY Guitar Weather Station_James Prosser.pd'_ patch you must first open the connection between the Arduino and PD-extended. 
+
+To do this simply open the _'Pduino-0.5 2.zip'_ folder and locate the _'DIY GWS Arduino Patch.pd'_ patch. Once opened navigate to the serial port switch and select the serial port of the Arduino (by default this should be '01'). 
 
 <a href="http://imgur.com/AXw5uTh"><img src="http://i.imgur.com/AXw5uTh.png" title="source: imgur.com" /></a>
 
