@@ -29,14 +29,14 @@ The colour code is as follows:
 
 **ANALOGUE PINS:**
 
-_1. Orange_
-_2. Blue_
-_3. Green_
-_4. Yellow_
-_5. Orange _
-_6. Blue_
-_7. Green _
-_8. Yellow_
+1. Orange
+2. Blue
+3. Green
+4. Yellow
+5. Orange 
+6. Blue
+7. Green
+8. Yellow
 
 
 **GROUND:**
