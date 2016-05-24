@@ -1,1 +1,1 @@
-![Main Controls for Weather Station](https://goo.gl/photos/5egPa3FMrBAJmkaaA)
+![Main Controls for Weather Station patch](<a href="http://imgur.com/uStiX73"><img src="http://i.imgur.com/uStiX73.png" title="source: imgur.com" /></a>)
