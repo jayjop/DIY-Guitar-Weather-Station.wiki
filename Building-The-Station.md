@@ -51,3 +51,38 @@ The colour code is as follows:
 **3v3:**
 
 1. Red short
+
+
+
+Next, I simply attached the upper compartment to the top of the lower section and gently fed the Jumper cables through the gaps.
+
+The breadboard could then be attached the wood and the cables placed in their relevant sections. 
+
+<a href="http://imgur.com/haRerxx"><img src="http://i.imgur.com/haRerxx.jpg" title="source: imgur.com" /></a>
+
+
+Once the breadboard was in place I could then start attaching the sensors and relevant resistors to the Breadboard. 
+
+For the PhotoCell (light) sensors I used _6.8K ohm_ resistors. This was found to produce the most stable output from the light sensors. 
+
+Below is a demonstration on how to connect each PhotoCell to the Arduino: <a href="http://imgur.com/Sh0L00Y"><img src="http://i.imgur.com/Sh0L00Y.png" title="source: imgur.com" /></a>
+
+
+The sensors were connected to the following analogue pins:
+
+_0. Photocell (rainfall)
+1. Photocell (rainfall)
+2. Photocell (rainfall)
+3. Photocell (rainfall)
+4. Photocell (rainfall)
+5. X
+6. Photocell (overall light input)
+7. Temperature_
+
+There is a total of 6 light sensors in place. For the first five I simply attached two Jumpercables in place of the PhotoCell sensors; as these would act as the rainfall sensors which were to be added later. 
+
+The sixth and final PhotoCell was simply placed directly to the Breadboard. This would act as the main light sensor for the overall light of the local weather conditions. 
+
+
+Next I placed the tempurate sensor
+
