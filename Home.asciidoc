@@ -1,1 +1,3 @@
 Welcome to the DIY-Guitar-Weather-Station wiki!
+
+In this wiki you will learn about how to use the Weather Station, a step by step guide on how to create your own and how the patch works.
