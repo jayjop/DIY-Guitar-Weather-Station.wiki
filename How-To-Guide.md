@@ -46,6 +46,6 @@ To stop the sequencer simply click STOP SEQUENCER:
 <a href="http://imgur.com/PUd8IBb"><img src="http://i.imgur.com/PUd8IBb.png" title="source: imgur.com" /></a>
 
 
-And that's it! Play around with different settings and you can even change the state of the Weather Station by artificially changing the local temperature. 
+And that's it! Play around with different settings and modes. You can even change the state of the Weather Station by artificially changing the local temperature. 
 
-A few examples include: Using a hairdryer to change the temperature. Use a blanket over the Weather Station to change the light. Pour a cub of water (or use a watering can) over the rain catchment area to simulate rainfall.   
+A few examples include: Using a hairdryer to change the temperature, using a blanket over the Weather Station to change the light, pour a cup of water (or use a watering can) over the rain catchment area to simulate rainfall.   
