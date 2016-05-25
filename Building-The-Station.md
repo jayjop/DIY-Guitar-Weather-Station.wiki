@@ -133,7 +133,7 @@ The beaker could then be placed tot he side of of the device and aligned with th
 As a final touch a waterproof fabric was cut and fixed around the Weather Station. This is to ensure the Arduino is covered from any corrosive elements such as rainwater. 
 
 
-An that's it! 
+And that's it! 
 
 
  
