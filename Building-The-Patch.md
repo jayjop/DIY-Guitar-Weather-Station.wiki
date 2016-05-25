@@ -87,4 +87,6 @@ Centigrade temperature = [(analog voltage in mV) - 500] / 10
 
 <a href="http://imgur.com/dYwClGB"><img src="http://i.imgur.com/dYwClGB.png" title="source: imgur.com" /></a>
 
-The incoming data from the five PhotoCells needed to be both stable and corrected in order to compensate for current light conditions in the local area (as these would fluctuate drastically). The _<_ objects are used to prevent the data from being passed 
+The incoming data from the five PhotoCells needed to be both stable and corrected in order to compensate for current light conditions in the local area (as these would fluctuate drastically depending on where the station is located). The _<_ objects are set using their subsequent light input reading. This will prevent the light from outputting a bang until the reading drops below the subsequent input reading. 
+
+
