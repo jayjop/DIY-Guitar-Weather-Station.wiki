@@ -30,7 +30,7 @@ _receive scale control_ receive data from the _hslider_ located in the main cont
 
 <a href="http://imgur.com/P0pj725"><img src="http://i.imgur.com/P0pj725.png" title="source: imgur.com" /></a>
 
-This operates int he same way as the 'Tenor scale selector for major and minor' section of the page. 
+This operates in the same way as the 'Tenor scale selector for major and minor' section of the page. 
  
 
 **Tenor oscillator**
