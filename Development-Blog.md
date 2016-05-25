@@ -2,7 +2,7 @@ During the early stages of development the idea of using weather to manipulate a
 
 Mind (2006) states that seasonal affective disorder (SAD) is a form of depression that people experience at a particular time of year or during a particular season. Daball and Kimpton (2015) suggest that cognitive behavioural therapy could be a useful way to deal with the effects of SAD. The idea of having the current weather conditions manipulate the tone of an electric guitar input could be used a therapeutic tool. 
 
-The Guitar Weather Station can also be used as an educational tool to aid in the development of improvisational skills and ear training. The Guitar Weather Station creates a series of notes taken from a scale which is chosen by the current weather conditions. As there is no indication to what scale is being played, the user must react immediately and work out the notes only by ear. 
+The Guitar Weather Station also has the potential to be used as an educational tool to aid in the development of improvisational skills and ear training. The Guitar Weather Station creates a series of notes taken from a scale which is chosen by the current weather conditions. As there is no indication to what scale is being played, the user must react immediately and work out the notes only by ear. 
 
 
 
