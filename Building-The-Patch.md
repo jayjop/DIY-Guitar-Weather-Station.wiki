@@ -18,7 +18,7 @@ This sub-patch contains all of the scales used by the tenor oscillator. The bang
 _metro_ is used to trigger the notes read by _tabread_. The velocity is patched to enable the user to switch between 'static', 'Random or 'light' control. The _metro_ object can be altered using the _hslider_ located on the main control section of the patch. _moses_ is used to smooth the numbers and prevent repetition.
 
 
-**Tenor scale selector for major and minor ** 
+**Tenor scale selector for major and minor** 
 
 <a href="http://imgur.com/iYeLdeE"><img src="http://i.imgur.com/iYeLdeE.png" title="source: imgur.com" /></a>
 
