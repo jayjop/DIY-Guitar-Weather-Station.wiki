@@ -13,7 +13,7 @@ The piece of wood was then sectioned as seen above. The squared section (measure
 
 A second piece of wood was cut into size using the same measurements. This would act as the housing for the Arduino which would sit underneath the sensor compartment. 
 
-_Please note: Any wood you cut using a typical saw may need to be sanded down and smoothed off in order for the piece to sit together comfortably. _
+_Please note: Any wood you cut using a typical saw may need to be sanded down and smoothed off in order for the piece to sit together with ease._
 
 Using super glue I then attached the sections together (as soon above) and cut two more short rectangular (14.2cm x 4cm) blocks to acts as separators between he upper and lower compartments. These were then attached using Velcro tape. This is to ensure I can still access the compartment containing the Arduino without breaking the wood. 
 
@@ -109,12 +109,9 @@ Once the sensors were in place the transparent cover could then be placed over t
 
 The next step was to attach the rainwater compartment to the main body of the Weather Station. To this I acquired a plant pot base that could then be used as the main catchment area.
 
-
 The top of the measurement beaker was then then cut at a angle to enable the water to filter to one side of the catchment area.  
 
-
 <a href="http://imgur.com/loWQUiE"><img src="http://i.imgur.com/loWQUiE.jpg" title="source: imgur.com" /></a>
-
 
 The bottom of the plant pot base had to be cut and smoothed to enable the funner to sit level on the base of the plate. 
 
@@ -128,7 +125,7 @@ Inside the beaker a small black spray cap from a guitar polish bottle was placed
 
 Once the spray cap was placed inside I could then attach the beaker to the bottom of the plant pot base. To do this I used superglue to ensure a tight seal so that no water could escape from the top of the beaker. 
 
-The beaker could then be placed tot he side of of the device and aligned with the five PhotoCells. The beaker can be fixed down with electric tape.
+The beaker could then be placed to the side of of the device and aligned with the five PhotoCells. The beaker can be fixed down with electric tape.
 
 As a final touch a waterproof fabric was cut and fixed around the Weather Station. This is to ensure the Arduino is covered from any corrosive elements such as rainwater. 
 
